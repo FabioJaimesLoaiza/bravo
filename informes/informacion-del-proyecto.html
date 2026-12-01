@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Información del Proyecto · BRAVO</title>
+  <link rel="icon" href="../img/logo-bravo.png">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-int">
+      <a href="../index.html" class="logo"><img src="../img/logo-bravo.png" alt="">BRAVO</a>
+      <nav>
+        <a href="../index.html#proyecto">Nuestro proyecto</a>
+        <a href="../index.html#informes">Informes</a>
+        <a href="../index.html#entregable">Entregable</a>
+        <a href="../index.html#nosotros">Quiénes somos</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="contenedor">
+      <a class="volver" href="../index.html#informes">← Todos los informes</a>
+      <span class="kicker" style="display:block">Informe 01</span>
+      <h1 style="margin:.3rem 0 .4rem">Información del Proyecto</h1>
+      <p class="sub" style="margin:0">Problema, objetivos, requisitos del cliente y diseño conceptual del generador.</p>
+      <img class="portada" src="../img/informe-informacion.jpg" alt="">
+    </div>
+  </section>
+
+  <main class="contenedor doc">
+
+      <h2>Identificación</h2>
+      <table>
+        <tr><th>Título</th><td>Generador de Señales Básico</td></tr>
+        <tr><th>Equipo</th><td>Bβ (BRAVO)</td></tr>
+        <tr><th>Integrantes</th><td>Jesús Arias, Jaime Besada, Fabio Jaimes y Juan Russo</td></tr>
+        <tr><th>Materia</th><td>Electrónica III — Universidad del Norte</td></tr>
+      </table>
+
+      <h2>¿Qué problema resolvemos?</h2>
+      <p>Las aplicaciones de los amplificadores operacionales suelen enseñarse de forma abstracta, y construir un generador
+      de señales es un tema que a los estudiantes de los primeros semestres les cuesta entender. Proponemos un generador
+      <strong>didáctico y modular</strong> donde cada etapa se puede ver y desconectar por separado.</p>
+
+      <h2>Objetivos</h2>
+      <p><strong>General:</strong> diseñar un generador de señales didáctico.</p>
+      <ul>
+        <li>Diseñar un sistema modular interactivo de generación de onda.</li>
+        <li>Desarrollar un Quick Start Guide de prácticas de laboratorio.</li>
+        <li>Validar el funcionamiento del circuito completo.</li>
+      </ul>
+
+      <h2>Requisitos principales</h2>
+      <ul>
+        <li>Ondas senoidal, triangular (o diente de sierra) y cuadrada.</li>
+        <li>Dos frecuencias y dos amplitudes seleccionables con botones.</li>
+        <li>Baja impedancia de salida; cargas desde 500 Ω.</li>
+        <li>Etapas en PCB por bloques desconectables, dentro de una caja con LED indicadores.</li>
+        <li>Error tolerado del 10 %.</li>
+      </ul>
+
+      <h2>Diseño conceptual</h2>
+      <p>Una fuente con adaptación AC/DC alimenta un <strong>oscilador base</strong> que genera la señal cuadrada
+      (opciones evaluadas: NE555, oscilador de relajación o XR2206). A partir de ella, módulos independientes forman la onda
+      triangular, la senoidal y la cuadrada ajustada a un mínimo de 0 V. Los botones (actuadores) seleccionan onda, amplitud
+      y frecuencia, y la salida se lleva a borneras para verla en el osciloscopio.</p>
+      <div class="panel-blanco" style="margin-top:1rem"><img src="../img/diagrama-bloques.png" alt="Diagrama de bloques del generador"></div>
+      <p style="margin-top:1rem"><a href="../index.html#entregable">Ver el entregable completo →</a></p>
+
+    <nav class="nav-informes" style="display:flex"><span></span><a href="ltspice.html">LTspice →</a></nav>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-int">
+      <div class="pie-marca"><img src="../img/logo-bravo.png" alt=""> Equipo BRAVO · Electrónica III · Universidad del Norte</div>
+    </div>
+  </footer>
+</body>
+</html>

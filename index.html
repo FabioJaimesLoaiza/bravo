@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRAVO · Generador de Señales Básico</title>
+  <meta name="description" content="Equipo BRAVO — Generador de señales didáctico (senoidal, triangular y cuadrada). Electrónica III, Universidad del Norte.">
+  <link rel="icon" href="img/logo-bravo.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-int">
+      <a href="#" class="logo"><img src="img/logo-bravo.png" alt="">BRAVO</a>
+      <nav>
+        <a href="#proyecto">Nuestro proyecto</a>
+        <a href="#informes">Informes</a>
+        <a href="#entregable">Entregable</a>
+        <a href="#nosotros">Quiénes somos</a>
+        <a href="#instagram">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PORTADA ================= -->
+    <section class="hero">
+      <div class="contenedor">
+        <div class="hero-grid">
+          <div>
+            <span class="etiqueta">Electrónica III · Universidad del Norte</span>
+            <h1>Generador de Señales <span>Básico</span></h1>
+            <p class="lead">
+              Somos el equipo <strong>BRAVO</strong>. Diseñamos y construimos un generador de señales
+              modular y didáctico que entrega ondas senoidales, triangulares y cuadradas con amplificadores operacionales.
+            </p>
+            <div class="botones">
+              <a href="#informes" class="boton">Ver informes</a>
+              <a href="https://www.instagram.com/bravoelectiii/?hl=es" class="boton sec" target="_blank" rel="noopener">Síguenos en Instagram</a>
+            </div>
+          </div>
+          <div class="hero-logo">
+            <img src="img/logo-bravo.png" alt="Logo del equipo BRAVO">
+          </div>
+        </div>
+
+        <div class="ondas" aria-hidden="true">
+          <div class="onda">
+            <svg viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M0 30 C18 2 32 2 50 30 S82 58 100 30 S132 2 150 30 S182 58 200 30 S232 2 250 30 S282 58 300 30 S332 2 350 30 S382 58 400 30"/></svg>
+            <span>Onda senoidal</span>
+          </div>
+          <div class="onda">
+            <svg viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M0 52 L25 8 L50 52 L75 8 L100 52 L125 8 L150 52 L175 8 L200 52 L225 8 L250 52 L275 8 L300 52 L325 8 L350 52 L375 8 L400 52"/></svg>
+            <span>Onda triangular</span>
+          </div>
+          <div class="onda">
+            <svg viewBox="0 0 300 60" preserveAspectRatio="none"><path d="M0 50 V10 H50 V50 H100 V10 H150 V50 H200 V10 H250 V50 H300 V10 H350 V50 H400"/></svg>
+            <span>Onda cuadrada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NUESTRO PROYECTO ================= -->
+    <section id="proyecto" class="seccion">
+      <div class="contenedor">
+        <span class="kicker">Nuestro proyecto</span>
+        <h2>¿Qué es un generador de señales?</h2>
+        <p class="sub">
+          Es un instrumento que produce señales eléctricas con una forma, frecuencia y amplitud conocidas.
+          Se usa en los laboratorios para probar circuitos y observar en el osciloscopio cómo responden.
+        </p>
+
+        <div class="dos-col">
+          <div>
+            <p class="sub" style="margin-bottom:1rem">
+              Para los estudiantes de los primeros semestres, las aplicaciones de los amplificadores operacionales
+              suelen ser abstractas. Nuestro generador es <strong>didáctico</strong>: cada etapa está en un módulo
+              que se puede desconectar, así se ve cómo un bloque depende del otro para formar la señal final.
+            </p>
+            <ul class="lista-check">
+              <li><strong>Tres formas de onda:</strong> senoidal, triangular (o diente de sierra) y cuadrada.</li>
+              <li><strong>Diseño modular:</strong> etapas en PCB separadas por bloques desconectables.</li>
+              <li><strong>Dos frecuencias y dos amplitudes</strong> seleccionables con botones.</li>
+              <li><strong>Baja impedancia de salida</strong> para poder conectar una carga.</li>
+              <li><strong>Caja desmontable</strong> de material no conductor, con botones etiquetados y LED indicadores.</li>
+              <li><strong>Quick Start Guide</strong> para usarlo en prácticas de laboratorio.</li>
+            </ul>
+          </div>
+          <figure style="margin:0">
+            <div class="panel-blanco">
+              <img src="img/diagrama-bloques.png" alt="Diagrama de bloques: alimentación AC/DC, actuadores, oscilador base, generadores de onda triangular, senoidal y cuadrada, salida de señales y visualizador">
+            </div>
+            <figcaption class="pie-figura">Diagrama de bloques del diseño conceptual</figcaption>
+          </figure>
+        </div>
+
+        <div class="datos">
+          <div class="dato"><strong>3</strong><span>Formas de onda</span></div>
+          <div class="dato"><strong>2</strong><span>Frecuencias seleccionables</span></div>
+          <div class="dato"><strong>2</strong><span>Amplitudes seleccionables</span></div>
+          <div class="dato"><strong>±10 %</strong><span>Error tolerado</span></div>
+          <div class="dato"><strong>≥ 500 Ω</strong><span>Resistencia de carga</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INFORMES ================= -->
+    <section id="informes" class="seccion alt">
+      <div class="contenedor">
+        <span class="kicker">Avances</span>
+        <h2>Informes del proyecto</h2>
+        <p class="sub">El desarrollo del generador paso a paso, desde la idea hasta las pruebas finales.</p>
+
+        <div class="informes">
+          <a class="informe" href="informes/informacion-del-proyecto.html">
+            <img src="img/informe-informacion.jpg" alt="">
+            <div class="informe-cuerpo">
+              <span class="num">INFORME 01</span>
+              <h3>Información del Proyecto</h3>
+              <p>Problema, objetivos, requisitos del cliente y diseño conceptual del generador.</p>
+              <span class="ver">Leer informe →</span>
+            </div>
+          </a>
+          <a class="informe" href="informes/ltspice.html">
+            <img src="img/informe-ltspice.jpg" alt="">
+            <div class="informe-cuerpo">
+              <span class="num">INFORME 02</span>
+              <h3>LTspice</h3>
+              <p>Simulación del circuito: oscilador, conformación de cada onda y resultados esperados.</p>
+              <span class="ver">Leer informe →</span>
+            </div>
+          </a>
+          <a class="informe" href="informes/protoboard.html">
+            <img src="img/informe-protoboard.jpg" alt="">
+            <div class="informe-cuerpo">
+              <span class="num">INFORME 03</span>
+              <h3>Implementación en Protoboard</h3>
+              <p>Montaje del prototipo, pruebas por etapas y ajustes antes de pasar a PCB.</p>
+              <span class="ver">Leer informe →</span>
+            </div>
+          </a>
+          <a class="informe" href="informes/pcb.html">
+            <img src="img/informe-pcb.jpg" alt="">
+            <div class="informe-cuerpo">
+              <span class="num">INFORME 04</span>
+              <h3>Diseño y Construcción del PCB</h3>
+              <p>Diseño de las tarjetas modulares, fabricación y montaje en el chasis.</p>
+              <span class="ver">Leer informe →</span>
+            </div>
+          </a>
+          <a class="informe" href="informes/pruebas-y-simulaciones.html">
+            <img src="img/informe-pruebas.jpg" alt="">
+            <div class="informe-cuerpo">
+              <span class="num">INFORME 05</span>
+              <h3>Pruebas y Simulaciones</h3>
+              <p>Mediciones con osciloscopio y comparación con los resultados simulados.</p>
+              <span class="ver">Leer informe →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENTREGABLE ================= -->
+    <section id="entregable" class="seccion">
+      <div class="contenedor">
+        <span class="kicker">Información extra</span>
+        <h2>Entregable: propuesta del proyecto</h2>
+        <p class="sub">Resumen de la propuesta de realización. Abre cada apartado o descarga el documento completo.</p>
+
+        <div class="acordeon">
+          <details open>
+            <summary>Planteamiento del problema</summary>
+            <div class="contenido">
+              <p>La construcción de un generador de señales puede ser un tema complejo que los estudiantes de los primeros
+              semestres de ingeniería electrónica no logran captar de forma apropiada. Además, la enseñanza actual de las
+              aplicaciones de los amplificadores operacionales puede resultar abstracta, lo que hace que los estudiantes
+              pierdan el interés y no entiendan a fondo su potencial.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Justificación</summary>
+            <div class="contenido">
+              <p>El generador permitirá a los estudiantes entender cómo los amplificadores operacionales se usan para formar
+              distintos tipos de señales (cuadrada, senoidal o triangular), observar el funcionamiento modular y la dependencia
+              de un módulo con otro. Los resultados aportarán información para debatir en los espacios de laboratorio.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Objetivos</summary>
+            <div class="contenido">
+              <p><strong>General:</strong> diseñar un generador de señales didáctico.</p>
+              <ul>
+                <li>Diseñar un sistema modular interactivo de generación de onda.</li>
+                <li>Desarrollar un Quick Start Guide de prácticas de laboratorio basado en el generador.</li>
+                <li>Validar el funcionamiento del circuito completo.</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary>Requerimientos del cliente</summary>
+            <div class="contenido">
+              <ul>
+                <li>Salida de tres señales: senoidal, triangular (o diente de sierra) y cuadrada.</li>
+                <li>Impedancia de salida baja, para poder conectar una carga.</li>
+                <li>Diseño modular: etapas impresas en una o varias PCB por bloques desconectables.</li>
+                <li>Dos frecuencias seleccionables por el diseñador; amplitud y offset fijos elegidos por el diseñador.</li>
+                <li>Dentro de una caja con botones etiquetados y LED de encendido/apagado de los módulos.</li>
+                <li>Manual de usuario tipo Quick Start Guide. No se requiere pantalla.</li>
+              </ul>
+              <p style="margin-top:.8rem"><strong>Restricciones:</strong> no puede usar como entrada un generador de los laboratorios
+              del Departamento de Ing. Eléctrica y Electrónica; dimensiones máximas iguales a las de un generador de la universidad
+              (153,6 × 460,5 × 603 mm); error tolerado del 10 %.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Factores considerados en el diseño</summary>
+            <div class="contenido">
+              <ul>
+                <li><strong>Seguridad:</strong> circuito dentro de una caja de plástico y acrílico para evitar accidentes eléctricos.</li>
+                <li><strong>Cultural:</strong> por su enfoque didáctico, se prioriza que la caja sea desmontable.</li>
+                <li><strong>Social:</strong> pensado para estudiantes de Electrónica I de la Universidad del Norte, con etiquetas que guían su uso.</li>
+                <li><strong>Ambiental:</strong> se usará en un laboratorio controlado, sin polvo, humedad ni agua.</li>
+                <li><strong>Económico:</strong> presupuesto de estudiante, se prefieren las opciones más asequibles.</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary>Alcances y limitaciones</summary>
+            <div class="contenido">
+              <p><strong>Alcances:</strong></p>
+              <ul>
+                <li>Diseño, construcción y visualización de las 3 formas de onda en el osciloscopio.</li>
+                <li>Cambio entre dos frecuencias y dos amplitudes.</li>
+                <li>Circuito desmontable, de tamaño reducido y peso ligero.</li>
+              </ul>
+              <p style="margin-top:.8rem"><strong>Limitaciones:</strong></p>
+              <ul>
+                <li>Sin barrido (sweep) de frecuencias, sin cambio de fase y sin salidas simultáneas (un solo puerto de salida).</li>
+                <li>No se prevén cargas inferiores a 500 Ω.</li>
+                <li>Sin pantalla LCD, cursores ni puerto para computador o memoria.</li>
+                <li>No se garantiza aislamiento del ruido externo ni protección contra sobrevoltajes (alimentación de 110 V).</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary>Entregables y recursos</summary>
+            <div class="contenido">
+              <p><strong>Entregables:</strong> Quick Start Guide, video del generador en funcionamiento, circuito en LTspice o NGSpice, diseños CAD y PCB.</p>
+              <p><strong>Recursos:</strong> osciloscopio, multímetro FLUKE, impresoras 3D, LTspice, NGSpice, software CAD y slicer,
+              protoboards, op-amps, transistores, resistencias, capacitores, adaptadores de voltaje y el Laboratorio de Control y Automatización LC1.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Estructura de trabajo (WBS)</summary>
+            <div class="contenido">
+              <p>Etapas: planeación → diseño del oscilador → diseño → desarrollo y pruebas del prototipo → circuitos en PCB → solidificación → entrega.</p>
+              <a href="img/wbs.jpg" target="_blank" rel="noopener"><img src="img/wbs.jpg" alt="WBS del proyecto BRAVO" style="border-radius:12px;margin-top:.6rem"></a>
+              <p style="margin-top:.8rem"><a href="https://lucid.app/lucidchart/381b932d-19f7-45b2-98f0-998770bcdc96/view" target="_blank" rel="noopener">Ver la ruta crítica en Lucidchart →</a></p>
+            </div>
+          </details>
+        </div>
+
+        <div class="descarga">
+          <div>
+            <h3>Documento completo</h3>
+            <p>Propuesta de realización del proyecto (Word).</p>
+          </div>
+          <a class="boton" href="descargas/Entregable-BRAVO-Electronica-III.docx" download>Descargar entregable</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QUIÉNES SOMOS ================= -->
+    <section id="nosotros" class="seccion alt">
+      <div class="contenedor">
+        <span class="kicker">Quiénes somos</span>
+        <h2>Equipo Bβ (BRAVO)</h2>
+        <p class="sub">Somos cuatro estudiantes de ingeniería de la Universidad del Norte. Cada uno tiene un rol dentro del equipo.</p>
+
+        <div class="equipo">
+          <article class="miembro">
+            <img class="foto" src="img/equipo-jaime-besada.jpg" alt="Foto de Jaime Besada" loading="lazy">
+            <h3>Jaime Besada</h3>
+            <span class="rol">Design Leader</span>
+            <p>Organiza el proyecto y se asegura de que todo esté en orden y se cumpla.</p>
+          </article>
+          <article class="miembro">
+            <img class="foto" src="img/equipo-fabio-jaimes.jpg" alt="Foto de Fabio Jaimes" loading="lazy">
+            <h3>Fabio Jaimes</h3>
+            <span class="rol">Archivist</span>
+            <p>Documenta todo lo trabajado en el proyecto.</p>
+          </article>
+          <article class="miembro">
+            <img class="foto" src="img/equipo-jesus-arias.jpg" alt="Foto de Jesús Arias" loading="lazy">
+            <h3>Jesús Arias</h3>
+            <span class="rol">Communications Officer</span>
+            <p>Se encarga de las redes sociales del equipo.</p>
+          </article>
+          <article class="miembro">
+            <img class="foto" src="img/equipo-juan-russo.jpg" alt="Foto de Juan Russo" loading="lazy">
+            <h3>Juan Russo</h3>
+            <span class="rol">Resource and Facilities Manager</span>
+            <p>Se encarga del presupuesto y los recursos.</p>
+          </article>
+        </div>
+
+        <div class="academico">
+          <img class="uninorte" src="img/logo-uninorte.jpg" alt="Universidad del Norte">
+          <dl>
+            <dt>Materia</dt><dd>Electrónica III</dd>
+            <dt>Profesor</dt><dd>Mauricio Pardo</dd>
+            <dt>Departamento</dt><dd>Ingeniería Eléctrica y Electrónica</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSTAGRAM ================= -->
+    <section id="instagram" class="seccion">
+      <div class="contenedor">
+        <a class="insta" href="https://www.instagram.com/bravoelectiii/?hl=es" target="_blank" rel="noopener">
+          <div class="insta-izq">
+            <div class="insta-icono" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>
+            </div>
+            <div>
+              <h3>@bravoelectiii</h3>
+              <p>Sigue el avance del proyecto en Instagram</p>
+            </div>
+          </div>
+          <span class="boton">Seguir</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-int">
+      <div class="pie-marca"><img src="img/logo-bravo.png" alt=""> Equipo BRAVO · Electrónica III · Universidad del Norte</div>
+      <div>© <span id="anio">2026</span></div>
+    </div>
+  </footer>
+  <script>document.getElementById("anio").textContent = new Date().getFullYear();</script>
+</body>
+</html>

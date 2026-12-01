@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LTspice · BRAVO</title>
+  <link rel="icon" href="../img/logo-bravo.png">
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor barra-int">
+      <a href="../index.html" class="logo"><img src="../img/logo-bravo.png" alt="">BRAVO</a>
+      <nav>
+        <a href="../index.html#proyecto">Nuestro proyecto</a>
+        <a href="../index.html#informes">Informes</a>
+        <a href="../index.html#entregable">Entregable</a>
+        <a href="../index.html#nosotros">Quiénes somos</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="contenedor">
+      <a class="volver" href="../index.html#informes">← Todos los informes</a>
+      <span class="kicker" style="display:block">Informe 02</span>
+      <h1 style="margin:.3rem 0 .4rem">LTspice</h1>
+      <p class="sub" style="margin:0">Simulación del circuito: oscilador, conformación de cada onda y resultados esperados.</p>
+      <img class="portada" src="../img/informe-ltspice-banner.jpg" alt="Logo de LTspice">
+    </div>
+  </section>
+
+  <main class="contenedor doc">
+
+    <h2 style="margin-top:0">Resumen</h2>
+    <p>El generador se simuló en LTspice con amplificadores OP07 y fuente dual de ±12 V. Un oscilador de relajación
+    genera la onda cuadrada; un integrador la convierte en triangular y dos integradores más la convierten en senoidal.
+    Al final, cada señal pasa por una etapa de adecuación que la deja entre 0 y 10 V aproximadamente.</p>
+
+    <table>
+      <thead><tr><th>Salida</th><th>Rango de voltaje</th><th>Frecuencias</th></tr></thead>
+      <tbody>
+        <tr><td>Cuadrada</td><td>≈ 0 a 10 V</td><td>≈ 300 Hz y 500 Hz</td></tr>
+        <tr><td>Triangular</td><td>≈ 0 a 10 V</td><td>≈ 300 Hz y 500 Hz</td></tr>
+        <tr><td>Senoidal</td><td>≈ 0 a 10 V</td><td>≈ 300 Hz y 500 Hz</td></tr>
+      </tbody>
+    </table>
+    <p>Para pasar a 500 Hz solo se cambian cuatro resistencias: R2 (110 k → 220 k), R4 (10 k → 6 k), R19 y R9 (500 Ω → 300 Ω).</p>
+
+    <h2>Informe completo</h2>
+    <div class="botones" style="margin-bottom:1rem">
+      <a class="boton" href="pdf/GUIA_LTSPICE_GENERADOR.pdf" target="_blank" rel="noopener">Abrir PDF</a>
+      <a class="boton sec" href="pdf/GUIA_LTSPICE_GENERADOR.pdf" download>Descargar PDF</a>
+    </div>
+    <iframe class="visor-pdf" src="pdf/GUIA_LTSPICE_GENERADOR.pdf#view=FitH" title="Guía de construcción y simulaciones en LTspice"></iframe>
+    <nav class="nav-informes" style="display:flex"><a href="informacion-del-proyecto.html">← Información del Proyecto</a><a href="protoboard.html">Implementación en Protoboard →</a></nav>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-int">
+      <div class="pie-marca"><img src="../img/logo-bravo.png" alt=""> Equipo BRAVO · Electrónica III · Universidad del Norte</div>
+    </div>
+  </footer>
+</body>
+</html>
