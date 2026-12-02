@@ -26,17 +26,34 @@
       <span class="kicker" style="display:block">Informe 05</span>
       <h1 style="margin:.3rem 0 .4rem">Pruebas y Simulaciones</h1>
       <p class="sub" style="margin:0">Mediciones con osciloscopio y comparación con los resultados simulados.</p>
-      <img class="portada" src="../img/informe-pruebas.jpg" alt="">
+      <img class="portada" src="../img/informe-pruebas-banner.jpg" alt="Capturas del osciloscopio de las ondas cuadrada, triangular y senoidal">
     </div>
   </section>
 
   <main class="contenedor doc">
 
-      <div class="pendiente">
-        <h2>Contenido en preparación</h2>
-        <p>Este informe se publicará pronto. Incluirá:</p>
-        <ul><li>Capturas del osciloscopio para cada onda.</li><li>Comparación entre simulación y medición.</li><li>Verificación del error frente al 10 % tolerado.</li><li>Conclusiones.</li></ul>
-      </div>
+    <h2 style="margin-top:0">Resumen</h2>
+    <p>Los módulos PCB se probaron con el osciloscopio en la configuración de 500 Hz, a la salida de los módulos oscilador,
+    triangular y senoidal (antes de las adecuaciones de 0 a 10 V, porque la placa madre aún no está terminada). Los valores
+    medidos se compararon con una simulación en LTspice del mismo circuito con los valores de 500 Hz.</p>
+    <table>
+      <thead><tr><th>Señal</th><th>V<sub>pp</sub> LTspice</th><th>V<sub>pp</sub> medido</th><th>Error</th><th>f LTspice</th><th>f medida</th><th>Error</th></tr></thead>
+      <tbody>
+        <tr><td>Cuadrada</td><td>21.98 V</td><td>21.8 V</td><td>0.8 %</td><td>506.9 Hz</td><td>519.4 Hz</td><td>2.5 %</td></tr>
+        <tr><td>Triangular</td><td>9.86 V</td><td>10.2 V</td><td>3.4 %</td><td>506.7 Hz</td><td>521.9 Hz</td><td>3.0 %</td></tr>
+        <tr><td>Senoidal</td><td>8.63 V</td><td>9.2 V</td><td>6.6 %</td><td>506.9 Hz</td><td>520.8 Hz</td><td>2.7 %</td></tr>
+      </tbody>
+    </table>
+    <p>Todos los errores quedan por debajo del 10 % tolerado. La frecuencia quedó en unos 520 Hz (4 % por encima de los
+    500 Hz del diseño) por las tolerancias de los componentes del oscilador. El informe también explica el corrimiento de DC
+    de la triangular, que viene de la ganancia DC del integrador y se corrige con el trimmer de referencia de la adecuación.</p>
+
+    <h2>Informe completo</h2>
+    <div class="botones" style="margin-bottom:1rem">
+      <a class="boton" href="pdf/PRUEBAS_Y_SIMULACIONES.pdf" target="_blank" rel="noopener">Abrir PDF</a>
+      <a class="boton sec" href="pdf/PRUEBAS_Y_SIMULACIONES.pdf" download>Descargar PDF</a>
+    </div>
+    <iframe class="visor-pdf" src="pdf/PRUEBAS_Y_SIMULACIONES.pdf#view=FitH" title="Pruebas y simulaciones"></iframe>
     <nav class="nav-informes" style="display:flex"><a href="pcb.html">← Diseño y Construcción del PCB</a><span></span></nav>
   </main>
 
