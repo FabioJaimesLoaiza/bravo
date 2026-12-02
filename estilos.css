@@ -138,6 +138,20 @@ nav a:hover { color: var(--acento); }
 .descarga h3 { margin: 0 0 .2rem; }
 .descarga p { margin: 0; color: var(--suave); }
 
+/* ---------- Descargas ---------- */
+.archivos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; align-items: start; }
+.grupo { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.4rem; display: flex; flex-direction: column; gap: .9rem; }
+.grupo-cab { display: flex; align-items: center; gap: .85rem; }
+.grupo-icono { width: 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; background: rgba(29, 233, 214, .12); color: var(--acento); flex: none; }
+.grupo h3 { margin: 0; font-size: 1.1rem; line-height: 1.2; }
+.grupo-cab span { color: var(--suave); font-size: .85rem; }
+.grupo > p { margin: 0; color: var(--suave); font-size: .95rem; }
+.archivo { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .7rem .9rem; border: 1px solid var(--borde); border-radius: 12px; text-decoration: none; color: var(--texto); transition: border-color .2s, background .2s; }
+.archivo:hover { border-color: var(--acento); background: rgba(29, 233, 214, .06); }
+.archivo b { display: block; font-weight: 600; font-size: .97rem; line-height: 1.3; }
+.archivo small { color: var(--suave); font-size: .82rem; }
+.archivo svg { flex: none; color: var(--acento); }
+
 /* ---------- Equipo ---------- */
 .equipo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
 @media (max-width: 1000px) { .equipo { grid-template-columns: repeat(2, 1fr); } }
