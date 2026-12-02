@@ -25,18 +25,34 @@
       <a class="volver" href="../index.html#informes">← Todos los informes</a>
       <span class="kicker" style="display:block">Informe 04</span>
       <h1 style="margin:.3rem 0 .4rem">Diseño y Construcción del PCB</h1>
-      <p class="sub" style="margin:0">Diseño de las tarjetas modulares, fabricación y montaje en el chasis.</p>
-      <img class="portada" src="../img/informe-pcb.jpg" alt="">
+      <p class="sub" style="margin:0">Diseño de las tarjetas modulares, fabricación y caja impresa en 3D.</p>
+      <img class="portada" src="../img/informe-pcb-banner.jpg" alt="Módulos oscilador, triangular y senoidal fabricados">
     </div>
   </section>
 
   <main class="contenedor doc">
 
-      <div class="pendiente">
-        <h2>Contenido en preparación</h2>
-        <p>Este informe se publicará pronto. Incluirá:</p>
-        <ul><li>Diseño de las PCB por módulos.</li><li>Proceso de fabricación y soldadura.</li><li>Montaje en el chasis y diseño de la caja.</li><li>Pruebas de funcionamiento de las PCB.</li></ul>
-      </div>
+    <h2 style="margin-top:0">Resumen</h2>
+    <p>Las tarjetas se diseñaron en Autodesk Fusion de forma modular: tres módulos (oscilador, triangular y senoidal) que se
+    conectan por headers a una placa madre, donde están las adecuaciones de 0 a 10 V, los selectores de onda y amplitud y la
+    conexión con los relés que cambian la frecuencia. Los módulos se mandaron a fabricar y se soldaron, con los LM741 sobre bases.</p>
+    <table>
+      <thead><tr><th>Tarjeta</th><th>Tamaño</th><th>LM741</th></tr></thead>
+      <tbody>
+        <tr><td>Módulo oscilador</td><td>33 × 57 mm</td><td>1</td></tr>
+        <tr><td>Módulo triangular</td><td>55 × 40 mm</td><td>2</td></tr>
+        <tr><td>Módulo senoidal</td><td>85 × 68 mm</td><td>3</td></tr>
+        <tr><td>Placa madre</td><td>190 × 166 mm</td><td>3</td></tr>
+      </tbody>
+    </table>
+    <p>El informe también incluye el diseño de la caja en SolidWorks, impresa en 3D, con ranuras de ventilación y los controles en la tapa.</p>
+
+    <h2>Informe completo</h2>
+    <div class="botones" style="margin-bottom:1rem">
+      <a class="boton" href="pdf/DISENO_CONSTRUCCION_PCB.pdf" target="_blank" rel="noopener">Abrir PDF</a>
+      <a class="boton sec" href="pdf/DISENO_CONSTRUCCION_PCB.pdf" download>Descargar PDF</a>
+    </div>
+    <iframe class="visor-pdf" src="pdf/DISENO_CONSTRUCCION_PCB.pdf#view=FitH" title="Diseño y construcción de la PCB"></iframe>
     <nav class="nav-informes" style="display:flex"><a href="protoboard.html">← Implementación en Protoboard</a><a href="pruebas-y-simulaciones.html">Pruebas y Simulaciones →</a></nav>
   </main>
 

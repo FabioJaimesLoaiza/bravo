@@ -26,17 +26,26 @@
       <span class="kicker" style="display:block">Informe 03</span>
       <h1 style="margin:.3rem 0 .4rem">Implementación en Protoboard</h1>
       <p class="sub" style="margin:0">Montaje del prototipo, pruebas por etapas y ajustes antes de pasar a PCB.</p>
-      <img class="portada" src="../img/informe-protoboard.jpg" alt="">
+      <img class="portada" src="../img/informe-protoboard-banner.jpg" alt="Montaje del generador en protoboard">
     </div>
   </section>
 
   <main class="contenedor doc">
 
-      <div class="pendiente">
-        <h2>Contenido en preparación</h2>
-        <p>Este informe se publicará pronto. Incluirá:</p>
-        <ul><li>Fotos del montaje en protoboard.</li><li>Pruebas de funcionamiento por etapa.</li><li>Prueba de los switches fuera del chasis.</li><li>Problemas encontrados y cómo se resolvieron.</li></ul>
-      </div>
+    <h2 style="margin-top:0">Resumen</h2>
+    <p>El circuito validado en LTspice se montó en dos protoboards con nueve LM741: en la de arriba las seis etapas que
+    generan las señales (oscilador, triangular y senoidal) y en la de abajo las tres adecuaciones de 0 a 10 V. Se armó
+    etapa por etapa, revisando cada una en el osciloscopio antes de conectar la siguiente.</p>
+    <p>Para cambiar entre 300 Hz y 500 Hz se usaron trimmers en lugar de las resistencias R2, R4, R19 y R9, y también en los
+    divisores de referencia de las adecuaciones. El circuito se alimentó primero con la fuente dual del laboratorio y después
+    con el cargador adaptado y el conversor DC-DC, con resultados similares a la simulación.</p>
+
+    <h2>Informe completo</h2>
+    <div class="botones" style="margin-bottom:1rem">
+      <a class="boton" href="pdf/IMPLEMENTACION_PROTOBOARD.pdf" target="_blank" rel="noopener">Abrir PDF</a>
+      <a class="boton sec" href="pdf/IMPLEMENTACION_PROTOBOARD.pdf" download>Descargar PDF</a>
+    </div>
+    <iframe class="visor-pdf" src="pdf/IMPLEMENTACION_PROTOBOARD.pdf#view=FitH" title="Guía de implementación en protoboard"></iframe>
     <nav class="nav-informes" style="display:flex"><a href="ltspice.html">← LTspice</a><a href="pcb.html">Diseño y Construcción del PCB →</a></nav>
   </main>
 
